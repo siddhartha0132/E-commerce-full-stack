@@ -1,0 +1,58 @@
+/* In ListProduct.css */
+
+.list-product {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px 50px;
+    margin: 30px;
+    border-radius: 6px;
+    background: white;
+}
+
+/* This is our NEW single grid container */
+.listproduct-format-main {
+    display: grid;
+    /* This defines the columns for the entire table */
+    grid-template-columns: 1fr 3fr 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    padding: 20px 0;
+    color: #454545;
+    font-size: 15px;
+    align-items: center; /* This will vertically center everything in a row */
+}
+
+/* A simple class to make header text bold */
+.listproduct-format {
+    align-items: center;
+    font-weight: 500;
+}
+
+.listproduct-product-icon {
+    height: 80px;
+}
+
+.listproduct-remove-icon {
+    cursor: pointer;
+    margin: auto;
+}
+.listproduct-allproduct{
+    overflow-y: auto;
+}
+@media(max-width:800px){
+    .list-product{
+        box-sizing: border-box;
+        width: 95%;
+        height: 100%;
+        padding: 10px 30px;
+        margin: 10px auto ;
+    }
+    .listproduct-format-main{
+        padding: 15px 0px;
+        color: #454545;
+        font-size: 12px;
+    }.listproduct-product-icon{
+        height: 60px;
+    }
+}
